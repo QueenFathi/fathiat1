@@ -14,7 +14,7 @@ function AnimatedSection({ children, className, ...props }: { children: React.Re
             ref={ref}
             initial={{ opacity: 0, y: 50 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 1, ease: "easeOut" }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
             className={className}
             {...props}
         >

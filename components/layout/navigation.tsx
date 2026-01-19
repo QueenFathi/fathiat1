@@ -99,6 +99,11 @@ export default function Navigation({ isDark, toggleTheme }: NavigationProps) {
           <div className="md:hidden pb-4 border-t border-border animate-in fade-in slide-in-from-top-2 duration-300">
             <div className="flex flex-col gap-4 pt-4">
               <CustomLink
+                href="#home"
+                title="Home"
+                isActive={activeSection === "home"}
+              />
+              <CustomLink
                 href="#about"
                 title="About"
                 isActive={activeSection === "about"}

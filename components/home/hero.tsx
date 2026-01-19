@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section id="home" data-section className="min-h-screen flex items-center justify-center pt-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto w-full">
-        <div className="absolute top-40 left-2/5 w-96 h-96 origin-top-left rotate-[25.55deg] bg-accent rounded-[200px] blur-[250px]" />
+        <div className="absolute top-40 left-2/5 h-60 w-60 sm:w-96 sm:h-96 origin-top-left rotate-[25.55deg] bg-accent rounded-[200px] blur-[250px]" />
         <div className="space-y-8 animate-in fade-in slide-in-from-bottom-20 duration-700 text-center items-center">
           <div className="space-y-4">
             <p className="text-accent font-heading font-semibold text-lg">Hello! Nice seeing you here</p>
